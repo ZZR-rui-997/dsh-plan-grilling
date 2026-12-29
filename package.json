@@ -1,6 +1,6 @@
 {
   "name": "dsh-plan-grilling",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Interview a plan before work starts: five rounds of grilling questions plus fact delegation, so the first wrong step does not cost a whole rework.",
   "type": "module",
   "license": "MIT",
@@ -45,7 +45,7 @@
     "LICENSE"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.3.0",
+    "dsh": ">=0.2.2-rc.1 <0.5.0",
     "node": ">=22.0.0"
   },
   "dsh": {
